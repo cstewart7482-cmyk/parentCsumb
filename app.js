@@ -1,17 +1,17 @@
 /* Replace these temporary URLs with your real resources. Keep the names so the page can render them automatically. */
 const tmpLinks = {
   calculator: 'https://docs.google.com/spreadsheets/',
-  childcareCampus: '#',
-  childcareCounty: '#',
-  childcareFinancialAid: '#',
-  childcareBackupCare: '#'
+  childcareReferral: 'https://www.cde.ca.gov/sp/cd/re/montereyrr.asp',
+  childcareSalinas: 'https://www.salinachildcare.org',
+  childcareMontereyCounty: 'https://montereycountychildcare.org',
+  childcareCampus: '#'
 };
 
 const childcareLinkData = [
-  ['Campus childcare resources', 'Recursos de cuidado infantil del campus', tmpLinks.childcareCampus, 'Replace with a verified CSUMB link', 'Reemplaza con un enlace verificado de CSUMB'],
-  ['Monterey County childcare search', 'Búsqueda de cuidado infantil del condado de Monterey', tmpLinks.childcareCounty, 'Replace with a local provider directory', 'Reemplaza con un directorio local de proveedores'],
-  ['Childcare financial assistance', 'Asistencia financiera para cuidado infantil', tmpLinks.childcareFinancialAid, 'Replace with benefits or subsidy information', 'Reemplaza con información de beneficios o subsidios'],
-  ['Backup care options', 'Opciones de cuidado de respaldo', tmpLinks.childcareBackupCare, 'Replace with emergency or short-term care options', 'Reemplaza con opciones de emergencia o corto plazo']
+  ['Monterey County Resource & Referral', 'Recursos y referencias del condado de Monterey', tmpLinks.childcareReferral, 'California Department of Education childcare resource and referral', 'Recursos y referencias del Departamento de Educación de California'],
+  ['Salinas childcare & local resources', 'Cuidado infantil y recursos locales de Salinas', tmpLinks.childcareSalinas, 'Local childcare information and resources', 'Información y recursos locales de cuidado infantil'],
+  ['Monterey County childcare', 'Cuidado infantil del condado de Monterey', tmpLinks.childcareMontereyCounty, 'Monterey County childcare information', 'Información de cuidado infantil del condado de Monterey'],
+  ['Campus childcare resources', 'Recursos de cuidado infantil del campus', tmpLinks.childcareCampus, 'Replace with a verified CSUMB link', 'Reemplaza con un enlace verificado de CSUMB']
 ];
 
 const languageToggle = document.getElementById('languageToggle');

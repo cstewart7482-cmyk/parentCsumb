@@ -100,7 +100,13 @@ async function loadPosts() {
     .order('created_at', { ascending: false })
     .limit(100);
   if (error) {
-    setBoardStatus(currentLanguage === 'en' ? 'Run supabase-schema.sql in your Supabase SQL Editor to activate the chatboard.' : 'Ejecuta supabase-schema.sql en el editor SQL de Supabase para activar el tablero.', true);
+    const details = [error.message, error.details, error.hint].filter(Boolean).join(' ');
+    setBoardStatus(
+      currentLanguage === 'en'
+        ? `Database error: ${details}`
+        : `Error de base de datos: ${details}`,
+      true
+    );
     return;
   }
   posts = data || [];
@@ -132,7 +138,13 @@ if (postForm) postForm.addEventListener('submit', async (event) => {
   const { error } = await supabaseClient.from('posts').insert({ name, category, body });
   submitButton.disabled = false;
   if (error) {
-    setBoardStatus(currentLanguage === 'en' ? 'Your post could not be published. Please try again.' : 'No se pudo publicar tu mensaje. Inténtalo de nuevo.', true);
+    const details = [error.message, error.details, error.hint].filter(Boolean).join(' ');
+    setBoardStatus(
+      currentLanguage === 'en'
+        ? `Database error: ${details}`
+        : `Error de base de datos: ${details}`,
+      true
+    );
     return;
   }
   postForm.reset();

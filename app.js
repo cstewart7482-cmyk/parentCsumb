@@ -1,4 +1,4 @@
-/* Replace these temporary URLs with your real resources. Keep the names so the page can render them automatically. */
+/* Site resource URLs */
 const tmpLinks = {
   calculator: 'https://docs.google.com/spreadsheets/',
   childcareReferral: 'https://www.cde.ca.gov/sp/cd/re/montereyrr.asp',
@@ -11,7 +11,6 @@ const childcareLinkData = [
   ['Monterey County Resource & Referral', 'Recursos y referencias del condado de Monterey', tmpLinks.childcareReferral, 'California Department of Education childcare resource and referral', 'Recursos y referencias del Departamento de Educación de California'],
   ['Salinas childcare & local resources', 'Cuidado infantil y recursos locales de Salinas', tmpLinks.childcareSalinas, 'Local childcare information and resources', 'Información y recursos locales de cuidado infantil'],
   ['Monterey County childcare', 'Cuidado infantil del condado de Monterey', tmpLinks.childcareMontereyCounty, 'Monterey County childcare information', 'Información de cuidado infantil del condado de Monterey'],
-  ['Campus childcare resources', 'Recursos de cuidado infantil del campus', tmpLinks.childcareCampus, 'Replace with a verified CSUMB link', 'Reemplaza con un enlace verificado de CSUMB']
 ];
 
 const languageToggle = document.getElementById('languageToggle');

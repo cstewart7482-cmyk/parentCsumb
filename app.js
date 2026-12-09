@@ -55,7 +55,7 @@ const postForm = document.getElementById('postForm');
 const categoryFilter = document.getElementById('categoryFilter');
 const boardStatus = document.getElementById('boardStatus');
 
-const SUPABASE_URL = 'https://tjidxzmfuoktsoplumg.supabase.co';
+const SUPABASE_URL = 'https://tjidxztmfuoktsoplumg.supabase.co';
 const SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_vSrsfJ1GGHe-e-Vm3NiEbg_9DrF6z3_';
 const supabaseClient = window.supabase?.createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY);
 let posts = [];
